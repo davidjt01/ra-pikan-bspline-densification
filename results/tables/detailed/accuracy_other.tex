@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Original-protocol mean $\pm$ sample standard deviation for advection--diffusion and Duffing. $\dagger$: nine finite outcomes, retaining the finite error near 20; the tenth outcome is nonfinite and is separately reported in Table~\ref{tab:duffing_robust}. All other cells use ten seeds. Advection uses the original incomplete boundary-loss protocol.}
+\label{tab:accuracy_other}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method & Advection Pe=100 & Advection Pe=500 & Duffing \\
+\midrule
+MLP-PINN & $3.385\pm0.968$ & $4.038\pm1.501$ & $0.398\pm0.031$ \\
+RAR-D PINN & $3.032\pm0.006$ & $3.069\pm0.012$ & $0.323\pm0.022$ \\
+Fixed ChebyPIKAN & $3.908\pm1.465$ & $3.840\pm1.539$ & $0.826\pm0.098$ \\
+Fixed B-spline PIKAN & $3.117\pm0.016$ & $3.114\pm0.014$ & $\mathbf{0.144\pm0.055}$ \\
+Uniform-ext PIKAN & $2.645\pm0.654$ & $3.073\pm0.131$ & $2.407\pm6.513^{\dagger}$ \\
+\rapikan{} & $\mathbf{1.737\pm0.785}$ & $\mathbf{3.063\pm0.130}$ & $0.812\pm0.060$ \\
+\bottomrule
+\end{tabular}
+\end{table}

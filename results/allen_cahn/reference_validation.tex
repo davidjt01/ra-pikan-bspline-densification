@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Post-training reference-resolution check for reaction-one Allen--Cahn with RAR-D. $D_{513,1025}$ is the reference discrepancy on the saved test grid: relative sample $L^2$ in the upper block and maximum absolute difference in the lower block. Fixed, hybrid and uniform columns give medians over ten saved predictions evaluated against the 1,025-node reference. Wins count hybrid improvements over fixed grids. These descriptive checks do not replace the primary reference or add training replications.}
+\label{tab:reference_validation}
+\begin{tabular}{lrrrrr}
+\toprule
+$\varepsilon$ & $D_{513,1025}$ & Fixed & Hybrid & Uniform & Wins \\
+\midrule
+\multicolumn{6}{l}{Relative sample $L^2$ error} \\
+0.05 & $1.19\times10^{-6}$ & $6.65\times10^{-3}$ & $4.35\times10^{-4}$ & $3.50\times10^{-4}$ & 10/10 \\
+0.1 & $2.97\times10^{-6}$ & $6.36\times10^{-3}$ & $4.91\times10^{-4}$ & $3.14\times10^{-4}$ & 10/10 \\
+\midrule
+\multicolumn{6}{l}{Sampled maximum error (reference agreement also in maximum norm)} \\
+0.05 & $2.38\times10^{-6}$ & $1.14\times10^{-2}$ & $1.37\times10^{-3}$ & $7.12\times10^{-4}$ & 10/10 \\
+0.1 & $4.94\times10^{-6}$ & $9.98\times10^{-3}$ & $1.11\times10^{-3}$ & $7.07\times10^{-4}$ & 10/10 \\
+\bottomrule
+\end{tabular}
+\end{table}

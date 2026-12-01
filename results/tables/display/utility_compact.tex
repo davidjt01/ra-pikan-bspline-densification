@@ -1,0 +1,11 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Direct-spline allocation at a ceiling of 1,000 whole-worker CPU seconds. Entries are medians of paired candidate/best-dense error ratios; below one favors the candidate. The best dense control is selected by relative $L^2$ error among the five controls in Section~\ref{sec:direct_setup}; the same control supplies the sampled maximum-error denominator. Robust benefit requires relative ratio $\leq.80$ and maximum ratio $\leq1$ in each discretization, together with the variability, ablation and numerical checks defined there.}
+\label{tab:utility}
+\begin{tabular}{@{}llrr@{}}\toprule
+Case & Training design & Relative $L^2$ ratio & Maximum ratio\\\midrule
+B2 & Cell quadrature & 1.16357 & 1.04317\\
+B2 & Fixed physical points & 0.88486 & 0.95601\\
+L1 & Cell quadrature & 1.34807 & 1.54738\\
+L1 & Fixed physical points & 0.79526 & 1.02727\\
+\bottomrule\end{tabular}\end{table}

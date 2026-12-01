@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Controlled B-spline capacity and isolated execution cost. Cells give median final parameter count / median wall seconds among successful runs, each executed alone with two CPU threads. The targeted/RAR-D advection cell contains nine successes; its failed run is excluded only from this conditional cost summary. Concurrent follow-up campaigns have a separate timing regime.}
+\label{tab:controlled_cost}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Schedule & Sampling & Allen--Cahn .05 & Advection 100 \\
+\midrule
+Fixed & Fixed & 910 / 443 & 910 / 718 \\
+Fixed & RAR-D & 910 / 511 & 910 / 821 \\
+Uniform & Fixed & 2860 / 386 & 2860 / 683 \\
+Uniform & RAR-D & 2860 / 437 & 2860 / 736 \\
+Targeted & Fixed & 2860 / 385 & 2860 / 680 \\
+Targeted & RAR-D & 2860 / 416 & 2860 / 727 \\
+Hybrid & Fixed & 2860 / 362 & 2860 / 680 \\
+Hybrid & RAR-D & 2860 / 412 & 2860 / 714 \\
+\bottomrule
+\end{tabular}
+\end{table}

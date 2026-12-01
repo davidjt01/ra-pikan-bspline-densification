@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Duffing outcome summaries without selective exclusion. Finite means retain the large finite error near 20. Failure-aware medians rank the nonfinite outcome after all finite errors; they do not assign it an arbitrary finite penalty. Quartiles refer only to finite outcomes.}
+\label{tab:duffing_robust}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & Nonfinite / total & Finite median & Q1 & Q3 & Failure-aware median \\
+\midrule
+MLP-PINN & 0 / 10 & $0.405$ & $0.368$ & $0.421$ & $0.405$ \\
+RAR-D PINN & 0 / 10 & $0.319$ & $0.309$ & $0.339$ & $0.319$ \\
+Fixed ChebyPIKAN & 0 / 10 & $0.793$ & $0.777$ & $0.823$ & $0.793$ \\
+Fixed B-spline PIKAN & 0 / 10 & $0.139$ & $0.117$ & $0.161$ & $0.139$ \\
+Uniform-ext PIKAN & 1 / 10 & $0.292$ & $0.119$ & $0.386$ & $0.307$ \\
+\rapikan{} & 0 / 10 & $0.788$ & $0.776$ & $0.826$ & $0.788$ \\
+\bottomrule
+\end{tabular}
+\end{table}

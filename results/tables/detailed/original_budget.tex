@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Prescribed original optimization budgets.
+Adam allocations and L-BFGS iteration limits are shown; early termination and closure counts need not be identical.
+\rapikan{} and Uniform-ext PIKAN split the Adam budget across phases.
+The probe gate (30\% probe ratio, 10\% minimum improvement threshold) may
+defer up to 70\% of each cycle's budget to a supplementary Adam phase.}
+\label{tab:budget}
+\begin{tabular}{lrrl}
+\toprule
+\textbf{Benchmark} & \textbf{Adam} & \textbf{L-BFGS} & \textbf{\rapikan{} split} \\
+\midrule
+Burgers / Allen--Cahn   & 2\,000 & 100 & 500 base + 3$\times$500   \\
+Adv-diffusion           & 3\,000 & 200 & 750 base + 3$\times$750   \\
+Duffing (B-spline)      & 3\,000 & 200 & 750 base + 3$\times$750   \\
+Duffing (\rapikan{})$^\dagger$ & 3\,000 & 200 & 1\,000 base + 2$\times$1\,000 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\noindent$^\dagger$ Duffing \rapikan{} uses ChebyPIKAN (no grid extension) with 2 cycles.
+\end{table}

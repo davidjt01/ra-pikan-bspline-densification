@@ -1,0 +1,20 @@
+\begin{table}[pos=htbp]
+\centering\small
+\caption{Six-method benchmark mean relative sample $L^2$ errors. Allen--Cahn row values denote $\varepsilon$, Burgers values $\nu$, and advection values Pe. Each row has ten intended seeds per method. $\dagger$: mean over all nine finite Duffing outcomes, including the error near 20; the additional nonfinite outcome is a failure in Table~\ref{tab:duffing_robust}. Bold marks the lowest mean among cells with ten finite outcomes and is descriptive. Sampling, gating and boundary-loss protocols differ between complete benchmark procedures; these means do not isolate schedule effects.}
+\label{tab:benchmark_compact}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Setting & MLP & RAR-D MLP & Chebyshev & Fixed B-spline & Uniform & RA-PIKAN \\
+\midrule
+Allen--Cahn $.1$ & $0.082$ & $0.102$ & $0.006$ & $0.012$ & $6.05\times10^{-4}$ & $\mathbf{4.80\times10^{-4}}$ \\
+Allen--Cahn $.05$ & $0.116$ & $0.140$ & $0.011$ & $0.011$ & $9.01\times10^{-4}$ & $\mathbf{4.91\times10^{-4}}$ \\
+Burgers $.01$ & $0.135$ & $0.145$ & $\mathbf{0.059}$ & $0.308$ & $0.183$ & $0.193$ \\
+Burgers $.005$ & $0.294$ & $0.271$ & $\mathbf{0.152}$ & $0.318$ & $0.286$ & $0.322$ \\
+Burgers $.001$ & $0.363$ & $0.355$ & $0.342$ & $0.354$ & $\mathbf{0.296}$ & $0.350$ \\
+Advection 100 & $3.385$ & $3.032$ & $3.908$ & $3.117$ & $2.645$ & $\mathbf{1.737}$ \\
+Advection 500 & $4.038$ & $3.069$ & $3.840$ & $3.114$ & $3.073$ & $\mathbf{3.063}$ \\
+Duffing & $0.398$ & $0.323$ & $0.826$ & $\mathbf{0.144}$ & $2.407^{\dagger}$ & $0.812$ \\
+\bottomrule
+\end{tabular}
+\end{table}

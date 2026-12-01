@@ -1,0 +1,13 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Requested larger-budget and sharp-interface tests: failure-aware median sample relative $L^2$ error over ten planned seeds after 10,000 Adam steps and the stated L-BFGS limit. $\dagger$ retains one failed targeted/RAR-D advection run. Ratios of these medians are not the paired ratios reported in the text.}
+\label{tab:budgetcompact}
+\begin{tabular}{@{}llrrr@{}}\toprule
+Setting & Sampling & Uniform & Targeted & Hybrid\\\midrule
+AC .05 & Fixed & $2.76\times10^{-4}$ & 0.016 & $3.78\times10^{-4}$ \\
+AC .05 & RAR-D & $2.03\times10^{-4}$ & 0.010 & $2.53\times10^{-4}$ \\
+Advection 100 & Fixed & 1.962 & 2.543 & 2.655 \\
+Advection 100 & RAR-D & 2.438 & 3.258$^{\dagger}$ & 2.722 \\
+AC .01, reaction 5 & Fixed & 0.608 & 0.700 & 0.671 \\
+AC .01, reaction 5 & RAR-D & 0.417 & 0.609 & 0.554 \\
+\bottomrule\end{tabular}\end{table}

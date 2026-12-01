@@ -1,0 +1,2117 @@
+{
+  "date": "2026-10-27",
+  "scope": "Descriptive analysis of existing completed studies; no new fits or significance tests",
+  "csv_sources": {
+    "pikan-dissertation\\results\\revision\\reports\\core\\runs.csv": "fba260980f0cbba9dfe67e495bbfbfc5d37f92e4dd9cf4102f16dad31d71bbd3",
+    "pikan-dissertation\\results\\revision_parallel\\reports\\extended\\runs.csv": "7528d512f683906c69c96bd6cd437496b26bac78ce10d7162bb84c04ad64f620",
+    "pikan-dissertation\\results\\revision_parallel\\reports\\sensitivity\\runs.csv": "504fc4604c2c354932a860fd81583891600462e46959d7f60c00df6344b25150"
+  },
+  "accuracy": [
+    {
+      "epsilon": 0.05,
+      "metric": "relative_l2",
+      "n": 10,
+      "fixed_median": 0.006653753109276295,
+      "hybrid_median": 0.00043618168274406344,
+      "uniform_median": 0.00035016417677979916,
+      "hybrid_vs_fixed_reduction_in_group_median_percent": 93.44457668355679,
+      "hybrid_vs_fixed_seed_wins": 10,
+      "hybrid_worst": 0.0010214755311608315
+    },
+    {
+      "epsilon": 0.05,
+      "metric": "linf",
+      "n": 10,
+      "fixed_median": 0.011363734491169453,
+      "hybrid_median": 0.0013682544231414795,
+      "uniform_median": 0.0007128193974494934,
+      "hybrid_vs_fixed_reduction_in_group_median_percent": 87.95946504905827,
+      "hybrid_vs_fixed_seed_wins": 10,
+      "hybrid_worst": 0.0021552443504333496
+    },
+    {
+      "epsilon": 0.05,
+      "metric": "mae",
+      "n": 10,
+      "fixed_median": 0.0021883571753278375,
+      "hybrid_median": 0.0001405280563631095,
+      "uniform_median": 0.00011719796020770445,
+      "hybrid_vs_fixed_reduction_in_group_median_percent": 93.57837660380751,
+      "hybrid_vs_fixed_seed_wins": 10,
+      "hybrid_worst": 0.00034068888635374606
+    },
+    {
+      "epsilon": 0.1,
+      "metric": "relative_l2",
+      "n": 10,
+      "fixed_median": 0.006369931390509009,
+      "hybrid_median": 0.0004872567515121773,
+      "uniform_median": 0.0003170638665324077,
+      "hybrid_vs_fixed_reduction_in_group_median_percent": 92.35067504434704,
+      "hybrid_vs_fixed_seed_wins": 10,
+      "hybrid_worst": 0.0009497471619397402
+    },
+    {
+      "epsilon": 0.1,
+      "metric": "linf",
+      "n": 10,
+      "fixed_median": 0.009998923167586327,
+      "hybrid_median": 0.0011074542999267578,
+      "uniform_median": 0.0007067173719406128,
+      "hybrid_vs_fixed_reduction_in_group_median_percent": 88.92426432961491,
+      "hybrid_vs_fixed_seed_wins": 10,
+      "hybrid_worst": 0.0028744935989379883
+    },
+    {
+      "epsilon": 0.1,
+      "metric": "mae",
+      "n": 10,
+      "fixed_median": 0.0022119382629171014,
+      "hybrid_median": 0.00016328076890204102,
+      "uniform_median": 0.00010686161112971604,
+      "hybrid_vs_fixed_reduction_in_group_median_percent": 92.61820405933452,
+      "hybrid_vs_fixed_seed_wins": 10,
+      "hybrid_worst": 0.00032167628523893654
+    }
+  ],
+  "sensitivity": [
+    {
+      "label": "Default",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.00043618168274406344,
+      "q1": 0.0004195908841211349,
+      "q3": 0.00045784608664689586,
+      "min": 0.0003891917585860938,
+      "max": 0.0010214755311608315,
+      "n": 10,
+      "values": [
+        0.0004243360017426312,
+        0.00045814341865479946,
+        0.0004634381039068103,
+        0.0003891917585860938,
+        0.00042693171417340636,
+        0.00041800917824730277,
+        0.0004454316513147205,
+        0.00045695409062318504,
+        0.0003993172140326351,
+        0.0010214755311608315
+      ],
+      "run_ids": [
+        "8868949cda5c25d9",
+        "74cc86caa7750477",
+        "76529dd17050233a",
+        "c59fcda680408154",
+        "c22c80111b023a71",
+        "ee02b13a1909f00f",
+        "08c344e6a1e8a762",
+        "ab7b72cd468b03d6",
+        "5774faf24f38fb9e",
+        "e78708960e2fb4fc"
+      ]
+    },
+    {
+      "label": "Grid = 3",
+      "config": {
+        "grid": "3",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.00028825605113524944,
+      "q1": 0.000240942132222699,
+      "q3": 0.0003300062890048139,
+      "min": 0.0002171636588172987,
+      "max": 0.00039320086943916976,
+      "n": 10,
+      "values": [
+        0.00031655741622671485,
+        0.00022501141938846558,
+        0.0003364610020071268,
+        0.00023496783978771418,
+        0.00033448924659751356,
+        0.0002171636588172987,
+        0.00039320086943916976,
+        0.00025886500952765346,
+        0.0003126703086309135,
+        0.0002638417936395854
+      ],
+      "run_ids": [
+        "613f72c667a48da4",
+        "5c4c2e75bdb61b5f",
+        "c57e0c04157d732c",
+        "fa9b0064e94da63b",
+        "9eeb2283e87a041a",
+        "444521c8c62e0877",
+        "b0aee4d3a0039837",
+        "ffe5392691a668e0",
+        "60570fa7c3c9fb6e",
+        "c2aaf14a8cdf4df7"
+      ]
+    },
+    {
+      "label": "Grid = 8",
+      "config": {
+        "grid": "8",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0008552547078579664,
+      "q1": 0.0006925330526428297,
+      "q3": 0.0009860952704912052,
+      "min": 0.00044339566375128925,
+      "max": 0.0011452126782387495,
+      "n": 10,
+      "values": [
+        0.00044339566375128925,
+        0.0009637162438593805,
+        0.000615624594502151,
+        0.0008391326991841197,
+        0.0011452126782387495,
+        0.0009935549460351467,
+        0.0008713767165318131,
+        0.0006748775485903025,
+        0.0010033330181613564,
+        0.0007454995648004115
+      ],
+      "run_ids": [
+        "ff2b6aebf0396791",
+        "adb91ae249a40cc2",
+        "a1b35d32db6a8cbe",
+        "dafc752c24da1cfd",
+        "337059d786266cda",
+        "4bfffaea27f129c2",
+        "80761ab344a9085b",
+        "56643e00ed28a10d",
+        "7479e0c0d0ea9863",
+        "933b42e6d5a00bc0"
+      ]
+    },
+    {
+      "label": "Bins = 5",
+      "config": {
+        "grid": "5",
+        "bins": "5",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0004160443495493382,
+      "q1": 0.00039631594700040296,
+      "q3": 0.0004803342671948485,
+      "min": 0.0003868462808895856,
+      "max": 0.0006716505740769207,
+      "n": 10,
+      "values": [
+        0.0003868462808895856,
+        0.00039529066998511553,
+        0.00044880431960336864,
+        0.0003883947210852057,
+        0.0004908442497253418,
+        0.00039939177804626524,
+        0.000420943193603307,
+        0.0006716505740769207,
+        0.00041114550549536943,
+        0.0005201915046200156
+      ],
+      "run_ids": [
+        "e5f312eeb9a19abb",
+        "5330f2d04ddd8aaa",
+        "26ee1ee265a316ea",
+        "f1c174376c635178",
+        "8913a7453b0a4b27",
+        "a4f00552d9cedd24",
+        "614ed344a25bf92e",
+        "ce200ff42b5ded8f",
+        "0cddab667c2c3f3a",
+        "234ef78ab6733638"
+      ]
+    },
+    {
+      "label": "Bins = 20",
+      "config": {
+        "grid": "5",
+        "bins": "20",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0005973775987513363,
+      "q1": 0.0005578917189268395,
+      "q3": 0.0009229785791831091,
+      "min": 0.000375290255760774,
+      "max": 0.009739967994391918,
+      "n": 10,
+      "values": [
+        0.0005534127703867853,
+        0.0006742803961969912,
+        0.004879097454249859,
+        0.0004970744485035539,
+        0.0005749819101765752,
+        0.001005877973511815,
+        0.0005713285645470023,
+        0.0006197732873260975,
+        0.000375290255760774,
+        0.009739967994391918
+      ],
+      "run_ids": [
+        "d07f51093da032dd",
+        "1d3bddc1f5dc8734",
+        "89aa6c1a1519b2ea",
+        "ed1db7648591add0",
+        "dc7b0c355ad486d0",
+        "6dccd33bf840c292",
+        "fc2a9c9085dbec88",
+        "6453e7b1e9627deb",
+        "c3e42f3c3b27eb0e",
+        "e54fbd85b5ef1e60"
+      ]
+    },
+    {
+      "label": "Knots = 2",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "2",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0012498633586801589,
+      "q1": 0.001199336809804663,
+      "q3": 0.0014164458843879402,
+      "min": 0.0008654539124108851,
+      "max": 0.0022011760156601667,
+      "n": 10,
+      "values": [
+        0.0012480842415243387,
+        0.0013457674067467451,
+        0.001251642475835979,
+        0.0022011760156601667,
+        0.0014400053769350052,
+        0.0011961031705141068,
+        0.0010495957685634494,
+        0.001209037727676332,
+        0.0008654539124108851,
+        0.001751028816215694
+      ],
+      "run_ids": [
+        "bec15d7ca35a216f",
+        "4d401e8773a63b05",
+        "59d371a2b815db01",
+        "f52648ef9b08140e",
+        "30cc3a60b2a1b65d",
+        "951cdda4b7ccd1e1",
+        "d2ea49fb1e37029e",
+        "2767362494f60384",
+        "9f8fff4b4fbcfc69",
+        "bf9e403a70f58173"
+      ]
+    },
+    {
+      "label": "Knots = 8",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "8",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0006324419227894396,
+      "q1": 0.0005432510806713253,
+      "q3": 0.0014202156162355095,
+      "min": 0.0005200064624659717,
+      "max": 0.006290630903095007,
+      "n": 10,
+      "values": [
+        0.0005256798467598855,
+        0.001612202380783856,
+        0.0005808871355839074,
+        0.000530705729033798,
+        0.0005200064624659717,
+        0.0006053854594938457,
+        0.0006594983860850334,
+        0.0008442553225904703,
+        0.006290630903095007,
+        0.0030057167168706656
+      ],
+      "run_ids": [
+        "254eb90d991c952b",
+        "17de135ce026d95b",
+        "ae37c7381aeccc7a",
+        "ebbf35c1c0ea5eaf",
+        "b094ea138ae74b80",
+        "43258af9c6db9104",
+        "6420a164cc66165a",
+        "fbbafe33990be928",
+        "1a19dc576db8f249",
+        "e8c68ebae00797c1"
+      ]
+    },
+    {
+      "label": "Added points = 100",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "100",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0005647101206704974,
+      "q1": 0.0004931476287310943,
+      "q3": 0.0006422321166610345,
+      "min": 0.00044162588892504573,
+      "max": 0.0012229521526023746,
+      "n": 10,
+      "values": [
+        0.00044162588892504573,
+        0.000589835224673152,
+        0.0006236113258637488,
+        0.0005395850166678429,
+        0.0004647792666219175,
+        0.00048688490642234683,
+        0.0005119357956573367,
+        0.0006484390469267964,
+        0.0007019676850177348,
+        0.0012229521526023746
+      ],
+      "run_ids": [
+        "43d72a16e5755877",
+        "3e38b897d6bece56",
+        "7f747abb102cb5fd",
+        "91dda6a062fa159d",
+        "8d37a7b008be796d",
+        "863b41b79fd26bb9",
+        "4c78c287feae3cba",
+        "4763a711dd4791b9",
+        "6c1d5b78f6699630",
+        "df9fd6923278043b"
+      ]
+    },
+    {
+      "label": "Added points = 400",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "400",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0003953279374400154,
+      "q1": 0.0003763278073165566,
+      "q3": 0.00043493461271282285,
+      "min": 0.0003422485024202615,
+      "max": 0.0007377422298304737,
+      "n": 10,
+      "values": [
+        0.0003855279355775565,
+        0.00042101353756152093,
+        0.00043957497109659016,
+        0.0003422485024202615,
+        0.0003768363094422966,
+        0.00037615830660797656,
+        0.00034689606400206685,
+        0.00040512793930247426,
+        0.00047371137770824134,
+        0.0007377422298304737
+      ],
+      "run_ids": [
+        "13698ffcd4945063",
+        "9fb086255d518e3d",
+        "9cd2e256d5f1f871",
+        "d83d46c3d5ca70f6",
+        "0739678ede1d194c",
+        "610eb7c1d21c157f",
+        "32fa78a043e5a1a6",
+        "b17d1cc614561a0d",
+        "b59382b4fec50279",
+        "ce90db448b9609ad"
+      ]
+    },
+    {
+      "label": "Cycles = 1",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "1",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.000995998503640294,
+      "q1": 0.0009875500691123307,
+      "q3": 0.0011255127901677042,
+      "min": 0.0007641889969818294,
+      "max": 0.0013547518756240606,
+      "n": 10,
+      "values": [
+        0.0009628958650864661,
+        0.0011100915726274252,
+        0.0013547518756240606,
+        0.001130653196014464,
+        0.000985124846920371,
+        0.0009959061862900853,
+        0.0007641889969818294,
+        0.0012468413915485144,
+        0.0009948257356882095,
+        0.0009960908209905028
+      ],
+      "run_ids": [
+        "cd9a88c3190df70f",
+        "5777058971d44674",
+        "550614635ee0df05",
+        "8341d6af0d4298b7",
+        "5fd48b8f5d940ce8",
+        "f569110bd6f86979",
+        "8dd57340d8441da9",
+        "738f96536caf88c8",
+        "e8bcd369bf9672b4",
+        "29e204a591ebd695"
+      ]
+    },
+    {
+      "label": "Cycles = 2",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "2",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0007109972648322582,
+      "q1": 0.0005861344106961042,
+      "q3": 0.0008587509219069034,
+      "min": 0.0004618945822585374,
+      "max": 0.01404719240963459,
+      "n": 10,
+      "values": [
+        0.0006467494531534612,
+        0.0007474264712072909,
+        0.0008265276555903256,
+        0.0004618945822585374,
+        0.0006745680584572256,
+        0.000869492010679096,
+        0.0005438706721179187,
+        0.0009848108747974038,
+        0.0005659293965436518,
+        0.01404719240963459
+      ],
+      "run_ids": [
+        "b3d0d498a70b9ea1",
+        "bcad1c76c5bf730a",
+        "7ab9469951fe6eae",
+        "87395b0ee8035556",
+        "6dc75623255717c9",
+        "8422a7abef72e601",
+        "cb0056e5e4e04192",
+        "18518abff9e0b1f9",
+        "314ae12034727a7b",
+        "06e925413998fdd9"
+      ]
+    },
+    {
+      "label": "Cycles = 4",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "4",
+        "percentile": "90.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0003694866463774815,
+      "q1": 0.0003566480227163993,
+      "q3": 0.0004637221063603647,
+      "min": 0.00030792277539148927,
+      "max": 0.0006702739628963172,
+      "n": 10,
+      "values": [
+        0.00030792277539148927,
+        0.00038156830123625696,
+        0.00037337865796871483,
+        0.00035846835817210376,
+        0.0003655946347862482,
+        0.0005208132788538933,
+        0.00034082081401720643,
+        0.0004911067080684006,
+        0.00035604124423116446,
+        0.0006702739628963172
+      ],
+      "run_ids": [
+        "a975eb073cd4b9b8",
+        "91c70e2e52dd5dca",
+        "d90f4dcc393acc6e",
+        "6f1aa2959f202232",
+        "e3e5412cf9d509a7",
+        "e57bfd530ff7fe27",
+        "437b7cbcf944307b",
+        "ccd08331e3bdbc89",
+        "a10343b77ce12542",
+        "758d6268d9b62f75"
+      ]
+    },
+    {
+      "label": "Percentile = 70.0",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "70.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.000850912561872974,
+      "q1": 0.0005779795756097883,
+      "q3": 0.00212930073030293,
+      "min": 0.00038864125963300467,
+      "max": 0.0036992384120821953,
+      "n": 10,
+      "values": [
+        0.0024656346067786217,
+        0.0011202991008758545,
+        0.0007565318956039846,
+        0.0009452932281419635,
+        0.0004423924838192761,
+        0.0027384115383028984,
+        0.0036992384120821953,
+        0.0007163296104408801,
+        0.00038864125963300467,
+        0.0005318628973327577
+      ],
+      "run_ids": [
+        "582861c6d814b701",
+        "e2a26231a4eb5cea",
+        "65eeb403691ee91a",
+        "7bad5da1601fa36c",
+        "1c1d59a23fa7f302",
+        "98d29b5a6d4ca976",
+        "2b7a0081924fab7d",
+        "fee4c129459d46a5",
+        "cb99618d49bfa596",
+        "78f0945ef918aeec"
+      ]
+    },
+    {
+      "label": "Percentile = 80.0",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "80.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.0011949133477173746,
+      "q1": 0.0006801120034651831,
+      "q3": 0.003830112051218748,
+      "min": 0.00038180904812179506,
+      "max": 0.007018620148301125,
+      "n": 10,
+      "values": [
+        0.0010115238837897778,
+        0.005158569663763046,
+        0.0006322042318060994,
+        0.0013783028116449714,
+        0.0008238353184424341,
+        0.0034529557451605797,
+        0.003955830819904804,
+        0.007018620148301125,
+        0.00038180904812179506,
+        0.0004835946310777217
+      ],
+      "run_ids": [
+        "5f8f540497c26114",
+        "4af8a9e1193b004f",
+        "b31e672ca9e05491",
+        "43e3db2729d16604",
+        "813569dfcd7de45f",
+        "d41bcf452cb6c4b6",
+        "e145e43851b234e7",
+        "c6401b35e85d00db",
+        "60ea89de23ffc070",
+        "97c5e50b97f2eb10"
+      ]
+    },
+    {
+      "label": "Percentile = 95.0",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "95.0",
+        "grow_hidden": "True"
+      },
+      "median": 0.00043618168274406344,
+      "q1": 0.0004195908841211349,
+      "q3": 0.00045784608664689586,
+      "min": 0.0003891917585860938,
+      "max": 0.0010214755311608315,
+      "n": 10,
+      "values": [
+        0.0004243360017426312,
+        0.00045814341865479946,
+        0.0004634381039068103,
+        0.0003891917585860938,
+        0.00042693171417340636,
+        0.00041800917824730277,
+        0.0004454316513147205,
+        0.00045695409062318504,
+        0.0003993172140326351,
+        0.0010214755311608315
+      ],
+      "run_ids": [
+        "982e4cec873167ea",
+        "c5cadc1c0ccdcebf",
+        "a99300913e63aa5c",
+        "94efe59cc44078fa",
+        "1c244d49eb439aed",
+        "a7d2b9baf8362aec",
+        "5a07377ec07d0191",
+        "e2a4b5119a9365db",
+        "b94dac5170090918",
+        "57cf6d9506f46480"
+      ]
+    },
+    {
+      "label": "Hidden growth = False",
+      "config": {
+        "grid": "5",
+        "bins": "10",
+        "knots": "5",
+        "n_add": "200",
+        "cycles": "3",
+        "percentile": "90.0",
+        "grow_hidden": "False"
+      },
+      "median": 0.0016671093180775642,
+      "q1": 0.001630336482776329,
+      "q3": 0.0020628129423130304,
+      "min": 0.0014403504319489002,
+      "max": 0.0022836460266262293,
+      "n": 10,
+      "values": [
+        0.0014403504319489002,
+        0.0017360151978209615,
+        0.0016454901779070497,
+        0.0016252852510660887,
+        0.0022836460266262293,
+        0.0016843281919136643,
+        0.0016498904442414641,
+        0.0021717455238103867,
+        0.001595063484273851,
+        0.002206932520493865
+      ],
+      "run_ids": [
+        "dc05b06e076363ca",
+        "4ad073cd64c40993",
+        "2eecdb9f6faecde3",
+        "ef8fa118919ae778",
+        "16b87993a6653064",
+        "19336573537ec0f0",
+        "aa9a58a74d4d3dc6",
+        "cb87ec4b7b307390",
+        "520704242b57f1d3",
+        "4e4ac1d75250a0ab"
+      ]
+    }
+  ],
+  "sensitivity_configuration_entries": 160,
+  "sensitivity_unique_run_ids": 160,
+  "sensitivity_all_16_medians_below_fixed_baseline": true,
+  "sensitivity_median_range": [
+    0.00028825605113524944,
+    0.0016671093180775642
+  ],
+  "sensitivity_worst_observed_error": 0.01404719240963459,
+  "unique_prediction_archives_reconstructed": 220,
+  "largest_reconstruction_discrepancy": {
+    "relative_l2": 8.890049538537448e-10,
+    "linf": 9.313225746154785e-10,
+    "mae": 2.399482921383589e-10
+  },
+  "prediction_sources": [
+    {
+      "run_id": "9fb45de5238c35ff",
+      "path": "pikan-dissertation\\results\\revision\\runs\\9fb45de5238c35ff\\predictions.npz",
+      "sha256": "6f0d54aefd3db95ba480644cba8bdda961d703fc1dd5c42191eb3a859f345554",
+      "n_points": 25600
+    },
+    {
+      "run_id": "1b18b7c8d434d6ac",
+      "path": "pikan-dissertation\\results\\revision\\runs\\1b18b7c8d434d6ac\\predictions.npz",
+      "sha256": "9ea1c64dbf91a30f4aff3ef6a1642d070aaed4d76a49b3923e9d5f4c5aef0a3b",
+      "n_points": 25600
+    },
+    {
+      "run_id": "edb4965ff76fc95f",
+      "path": "pikan-dissertation\\results\\revision\\runs\\edb4965ff76fc95f\\predictions.npz",
+      "sha256": "e5ffeb00518c57306ec1ee2a43dc19dced6effd3e435d7124bc9a41a7b004b24",
+      "n_points": 25600
+    },
+    {
+      "run_id": "358ca9dae0485d61",
+      "path": "pikan-dissertation\\results\\revision\\runs\\358ca9dae0485d61\\predictions.npz",
+      "sha256": "7d070d382b624d75b6ff1bea07217faae34e0d51f87ef46d99ba77078a9da171",
+      "n_points": 25600
+    },
+    {
+      "run_id": "47c297fd56b7fde9",
+      "path": "pikan-dissertation\\results\\revision\\runs\\47c297fd56b7fde9\\predictions.npz",
+      "sha256": "35e7f3bee50442c56def92c9b1d346e21b9f944b3101019ec75fadeca67f17e5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "cb72a466d384174c",
+      "path": "pikan-dissertation\\results\\revision\\runs\\cb72a466d384174c\\predictions.npz",
+      "sha256": "7124d169987dff950b942121a3ab87ced849af079bee82cf42aad77b52382e4d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "f50b49c38745bb8f",
+      "path": "pikan-dissertation\\results\\revision\\runs\\f50b49c38745bb8f\\predictions.npz",
+      "sha256": "10e18b07379a85e1e2cba51b0cc5e39fbd91bf92fd9a52b2acd6c69f20f528f4",
+      "n_points": 25600
+    },
+    {
+      "run_id": "eec16fa0bafbe7c6",
+      "path": "pikan-dissertation\\results\\revision\\runs\\eec16fa0bafbe7c6\\predictions.npz",
+      "sha256": "2b2c11ba9921b2b94ab0f0be673b7ccc82c02beb14dfe9ede674f60e719bb216",
+      "n_points": 25600
+    },
+    {
+      "run_id": "801aba1369c81602",
+      "path": "pikan-dissertation\\results\\revision\\runs\\801aba1369c81602\\predictions.npz",
+      "sha256": "1d98a7c324e5f7887b2dbb616833bac8c3a668cff9f43528f9968155fccd205c",
+      "n_points": 25600
+    },
+    {
+      "run_id": "56336c59a1824853",
+      "path": "pikan-dissertation\\results\\revision\\runs\\56336c59a1824853\\predictions.npz",
+      "sha256": "bda92ccaa2c2c48a2c1a4a9dbf4c846e80f4e28b3e43406eab95a99d6b1d42f4",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8868949cda5c25d9",
+      "path": "pikan-dissertation\\results\\revision\\runs\\8868949cda5c25d9\\predictions.npz",
+      "sha256": "d6f2ffd469d0be704de98cd150bc15d7f4ae2582e1648b9083195b06799d930d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "74cc86caa7750477",
+      "path": "pikan-dissertation\\results\\revision\\runs\\74cc86caa7750477\\predictions.npz",
+      "sha256": "2d5160d0ed3b9745a2fbb43346803fae2bc8e6fc74b93bafea95517447c59ccc",
+      "n_points": 25600
+    },
+    {
+      "run_id": "76529dd17050233a",
+      "path": "pikan-dissertation\\results\\revision\\runs\\76529dd17050233a\\predictions.npz",
+      "sha256": "2cc315e665f06ec7c023f0b665597d27993dc9a7cd00b5e7cee89a27c22b3d88",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c59fcda680408154",
+      "path": "pikan-dissertation\\results\\revision\\runs\\c59fcda680408154\\predictions.npz",
+      "sha256": "324c32b2242a205d7b003ec9f262dcb94e8143ee41786ace1264b281435d7cd5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c22c80111b023a71",
+      "path": "pikan-dissertation\\results\\revision\\runs\\c22c80111b023a71\\predictions.npz",
+      "sha256": "0a358084a275227515d79f3ee4bc9369721449421159947ee6187411c2711b92",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ee02b13a1909f00f",
+      "path": "pikan-dissertation\\results\\revision\\runs\\ee02b13a1909f00f\\predictions.npz",
+      "sha256": "c8b11ca4dbd8e5eb4b66465859e0f3a6060971b1245c721bee01a87a9316ba7f",
+      "n_points": 25600
+    },
+    {
+      "run_id": "08c344e6a1e8a762",
+      "path": "pikan-dissertation\\results\\revision\\runs\\08c344e6a1e8a762\\predictions.npz",
+      "sha256": "8d2146e85153175735d74ac76a457515c819a7cb15c1ec75f2a832d2ecf81194",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ab7b72cd468b03d6",
+      "path": "pikan-dissertation\\results\\revision\\runs\\ab7b72cd468b03d6\\predictions.npz",
+      "sha256": "92193808816478cf714b109d656b8a79b66cb8f30c9ff9f3b02b48a729a23e44",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5774faf24f38fb9e",
+      "path": "pikan-dissertation\\results\\revision\\runs\\5774faf24f38fb9e\\predictions.npz",
+      "sha256": "d081e5dfc757f26c942246153bb28e515e4871f78547de5d21cfdcb90cd43a47",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e78708960e2fb4fc",
+      "path": "pikan-dissertation\\results\\revision\\runs\\e78708960e2fb4fc\\predictions.npz",
+      "sha256": "f2773f6334f56d792a4777adfee0cdcb2d599e8630fa66425a2a580b244a92a8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "47c1d5dc584a5951",
+      "path": "pikan-dissertation\\results\\revision\\runs\\47c1d5dc584a5951\\predictions.npz",
+      "sha256": "2bfaa9646ae209c734e697128b6e73cb82a0c1c112359109862cc3cdfa818b3a",
+      "n_points": 25600
+    },
+    {
+      "run_id": "590638ceab236d23",
+      "path": "pikan-dissertation\\results\\revision\\runs\\590638ceab236d23\\predictions.npz",
+      "sha256": "99e2ad5667838fdd81115b13b23e8572bd42aa4a1e64d0d50347f6550f7507d6",
+      "n_points": 25600
+    },
+    {
+      "run_id": "7ec1735d51d04a7f",
+      "path": "pikan-dissertation\\results\\revision\\runs\\7ec1735d51d04a7f\\predictions.npz",
+      "sha256": "7712e56eea604c7fa1c7e0da57d434851dc7bac94967fd22e4e718a9c6d5d341",
+      "n_points": 25600
+    },
+    {
+      "run_id": "19a9d6763f511ad0",
+      "path": "pikan-dissertation\\results\\revision\\runs\\19a9d6763f511ad0\\predictions.npz",
+      "sha256": "b588d8dd5215a49e454ecf87f40d317c24ae55e146282db1a1ce747cc4360ef5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "2cf58ee7cfaf85f5",
+      "path": "pikan-dissertation\\results\\revision\\runs\\2cf58ee7cfaf85f5\\predictions.npz",
+      "sha256": "8824c3776c6ac4c4345f82ab90dd439c48beb974f356e210bd7129fc2cbfea83",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c026130a605d8c9c",
+      "path": "pikan-dissertation\\results\\revision\\runs\\c026130a605d8c9c\\predictions.npz",
+      "sha256": "41aa1f7755fb8c910878efea5ee1471838f0ab738a0c4c36f5ac741493da8214",
+      "n_points": 25600
+    },
+    {
+      "run_id": "34bbf55ca80a9bec",
+      "path": "pikan-dissertation\\results\\revision\\runs\\34bbf55ca80a9bec\\predictions.npz",
+      "sha256": "8e2ccca4c13f313f33e0e07862edb50eba7092a0a846eb478eafe6ddd56e35a0",
+      "n_points": 25600
+    },
+    {
+      "run_id": "a14e79d4d8ede40a",
+      "path": "pikan-dissertation\\results\\revision\\runs\\a14e79d4d8ede40a\\predictions.npz",
+      "sha256": "788fdaf83f62a937968c93f9200a0ff61645a60137ce8d2209e9fb4dfaf5e5f4",
+      "n_points": 25600
+    },
+    {
+      "run_id": "40eafb7f3267d406",
+      "path": "pikan-dissertation\\results\\revision\\runs\\40eafb7f3267d406\\predictions.npz",
+      "sha256": "ba14692b46ced41d2043aab98c56e5689dbec7137521b9bb7507759ec0e97ed9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "f12c562e5b1d0a9b",
+      "path": "pikan-dissertation\\results\\revision\\runs\\f12c562e5b1d0a9b\\predictions.npz",
+      "sha256": "23f3fda89899e466c4a645fad5627a7ee6d87e215fc0e23ac592a0f97b9572fc",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e345a4fd0a5dc78e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e345a4fd0a5dc78e\\predictions.npz",
+      "sha256": "ce2c3a4dacfbd4cba34a05e30bcbee65b5a5dcfc1c193b4b2520c41c79972460",
+      "n_points": 25600
+    },
+    {
+      "run_id": "f65c58762c0d4174",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\f65c58762c0d4174\\predictions.npz",
+      "sha256": "2c17ac393181839eee0e20ccfcaf02c02d34a9255bd6102afbc84a665b80eec7",
+      "n_points": 25600
+    },
+    {
+      "run_id": "7e0361a1e83f6bb5",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\7e0361a1e83f6bb5\\predictions.npz",
+      "sha256": "6199e8bbf0e5c0a703adab5b7386def1b43ad2c35d9f035b4f5721875a088e80",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b82e1ff463963472",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b82e1ff463963472\\predictions.npz",
+      "sha256": "475a4b62bd53a8ad196780ae2eec211bbdb0c27127daf9187b2f30b16b4794d9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "3bce2ad964274212",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\3bce2ad964274212\\predictions.npz",
+      "sha256": "2fb19e5071f09dde9eedb7f5f338f328f8ae067430f56b95ef21ec6a3b32e722",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e72bc2784545873f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e72bc2784545873f\\predictions.npz",
+      "sha256": "37527a10a84a42fa80194341183e4f4a65be954157ef5ce922a51a7d5632b896",
+      "n_points": 25600
+    },
+    {
+      "run_id": "65f0d1ef4045e670",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\65f0d1ef4045e670\\predictions.npz",
+      "sha256": "b48e15fbd767af2a3e42e55fbbfca4e6eb5d72135fb3e2504fdb4bacf545eced",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4cdb6a34d362eed6",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4cdb6a34d362eed6\\predictions.npz",
+      "sha256": "63f2e095beff5c1aed4593b25f1a9a73a06eadaa6d155cca2bec198c9c848e4b",
+      "n_points": 25600
+    },
+    {
+      "run_id": "161e8aaec899bf42",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\161e8aaec899bf42\\predictions.npz",
+      "sha256": "413b85df970d6631680f166dd7aa7564c4e0f92fa567d28e19d4b8a375c31eb5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "563040a337a778de",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\563040a337a778de\\predictions.npz",
+      "sha256": "b5d09efc622ff105f54aec308b66950359bac500c4ee83e1a5214bb40d442c04",
+      "n_points": 25600
+    },
+    {
+      "run_id": "2527125ed087b037",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\2527125ed087b037\\predictions.npz",
+      "sha256": "b7a72b335807895baeac2c742c9c6b794cb2f29e789b3b09218c2c46446a4687",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5c3c50b698a8bc64",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5c3c50b698a8bc64\\predictions.npz",
+      "sha256": "b2d3eaf1abd883b19dae05d0645623c0bd3d3a106130466969a8098ce9173ab7",
+      "n_points": 25600
+    },
+    {
+      "run_id": "35cea63668535e18",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\35cea63668535e18\\predictions.npz",
+      "sha256": "6356d3ee901de48c09362fe66890fe09bc00357fd2d23bbbe69c864eda1dca06",
+      "n_points": 25600
+    },
+    {
+      "run_id": "d341345406ea923d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\d341345406ea923d\\predictions.npz",
+      "sha256": "74de6f651dbc3582753c58c57acf4f654c9317d78aef3d2065adf0b0e9070840",
+      "n_points": 25600
+    },
+    {
+      "run_id": "7aed95612d1e08b8",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\7aed95612d1e08b8\\predictions.npz",
+      "sha256": "cdf60bf9ca2c58ab62139b80c24630197f792a11c019dd3f59981bba1ce794c9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "0cb06e5f7af94791",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\0cb06e5f7af94791\\predictions.npz",
+      "sha256": "9545d393710b600868cdf60664b5ad50c165c20276144277041130d3bae2d8b3",
+      "n_points": 25600
+    },
+    {
+      "run_id": "01f382ca8d3d2723",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\01f382ca8d3d2723\\predictions.npz",
+      "sha256": "cc2f5180929aba69645f464b6c7e998c3debc813b1320071816cf0288cfc3d87",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c362a0dcc16b6657",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c362a0dcc16b6657\\predictions.npz",
+      "sha256": "9f0acaa7d6fc3d1e79d4a191d08c5167e4964812275c15f1d8e7cbe01dedac15",
+      "n_points": 25600
+    },
+    {
+      "run_id": "6b8d90a4e10aa42d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\6b8d90a4e10aa42d\\predictions.npz",
+      "sha256": "92f04b0c891692039dc4e0078046e29284a6379484d3acea6e1b1187e0f45fdb",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ccf35f435fc5c1ea",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ccf35f435fc5c1ea\\predictions.npz",
+      "sha256": "33c9bde41b9c3cd933f521bf84701cdec9e2756ce19ab57648ea01425f02356a",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e134cb27d546456d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e134cb27d546456d\\predictions.npz",
+      "sha256": "68eb344967c494ca065ab25f7dfec0c893423a4a0801a5f6b1e8b52d28bf922d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "364185509dbb131b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\364185509dbb131b\\predictions.npz",
+      "sha256": "daed5eccf7623503d4825ea174ad65023a1ad5d2ecd8136c85ee1fe27e39b25e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "0f5a007c37099541",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\0f5a007c37099541\\predictions.npz",
+      "sha256": "8513dece3d25796cac506c4fcaa85b2903616c20adbd360ac4d36b0be6293562",
+      "n_points": 25600
+    },
+    {
+      "run_id": "610d76ee777b1a29",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\610d76ee777b1a29\\predictions.npz",
+      "sha256": "d77226890707397915ffcd1e65585be6e1012df938f71cfa6d904af969c0e4eb",
+      "n_points": 25600
+    },
+    {
+      "run_id": "9bf15289dcdbbc5b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\9bf15289dcdbbc5b\\predictions.npz",
+      "sha256": "5c3cd4f2335df2a1b7740334a332e0ba5d23e44adcea39b1093785984ca005a2",
+      "n_points": 25600
+    },
+    {
+      "run_id": "f4ea7f549d420d36",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\f4ea7f549d420d36\\predictions.npz",
+      "sha256": "ea20171077eba90b83f34cac2917e9f323792f429ae4a4609c154b591bfc691c",
+      "n_points": 25600
+    },
+    {
+      "run_id": "eba8494dfad6a971",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\eba8494dfad6a971\\predictions.npz",
+      "sha256": "a86d233f50b5af2da79e6ab6117870b7b26ffac34184247fa234e920e3942407",
+      "n_points": 25600
+    },
+    {
+      "run_id": "0c67217badaf35b4",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\0c67217badaf35b4\\predictions.npz",
+      "sha256": "48f00184cf8836c18cfb77283b5b83b38e2aa8e8ec0212eda48c31ca43a0989e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b489177df98a0ded",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b489177df98a0ded\\predictions.npz",
+      "sha256": "8a96d7820d04137033035558def930ec48249bd79508c2f9761c44074011f28d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "2d9c8ac12bdd3c81",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\2d9c8ac12bdd3c81\\predictions.npz",
+      "sha256": "850c2af8454306fe82a92eb511aee9f1249d54dfcd604fed682721247d23d221",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8868949cda5c25d9",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\8868949cda5c25d9\\predictions.npz",
+      "sha256": "d6f2ffd469d0be704de98cd150bc15d7f4ae2582e1648b9083195b06799d930d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "74cc86caa7750477",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\74cc86caa7750477\\predictions.npz",
+      "sha256": "2d5160d0ed3b9745a2fbb43346803fae2bc8e6fc74b93bafea95517447c59ccc",
+      "n_points": 25600
+    },
+    {
+      "run_id": "76529dd17050233a",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\76529dd17050233a\\predictions.npz",
+      "sha256": "2cc315e665f06ec7c023f0b665597d27993dc9a7cd00b5e7cee89a27c22b3d88",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c59fcda680408154",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c59fcda680408154\\predictions.npz",
+      "sha256": "324c32b2242a205d7b003ec9f262dcb94e8143ee41786ace1264b281435d7cd5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c22c80111b023a71",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c22c80111b023a71\\predictions.npz",
+      "sha256": "0a358084a275227515d79f3ee4bc9369721449421159947ee6187411c2711b92",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ee02b13a1909f00f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ee02b13a1909f00f\\predictions.npz",
+      "sha256": "c8b11ca4dbd8e5eb4b66465859e0f3a6060971b1245c721bee01a87a9316ba7f",
+      "n_points": 25600
+    },
+    {
+      "run_id": "08c344e6a1e8a762",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\08c344e6a1e8a762\\predictions.npz",
+      "sha256": "8d2146e85153175735d74ac76a457515c819a7cb15c1ec75f2a832d2ecf81194",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ab7b72cd468b03d6",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ab7b72cd468b03d6\\predictions.npz",
+      "sha256": "92193808816478cf714b109d656b8a79b66cb8f30c9ff9f3b02b48a729a23e44",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5774faf24f38fb9e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5774faf24f38fb9e\\predictions.npz",
+      "sha256": "d081e5dfc757f26c942246153bb28e515e4871f78547de5d21cfdcb90cd43a47",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e78708960e2fb4fc",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e78708960e2fb4fc\\predictions.npz",
+      "sha256": "f2773f6334f56d792a4777adfee0cdcb2d599e8630fa66425a2a580b244a92a8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "613f72c667a48da4",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\613f72c667a48da4\\predictions.npz",
+      "sha256": "d61e7a0fd5737355df07ca291c5efccb7b3cdc1ea0e0fb331802a8db8db69360",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5c4c2e75bdb61b5f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5c4c2e75bdb61b5f\\predictions.npz",
+      "sha256": "350eac0d67c5851d8319e98efc7fe7db2ac55710b4d1067cb885a8f4ece526c7",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c57e0c04157d732c",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c57e0c04157d732c\\predictions.npz",
+      "sha256": "414a52aca19f28214423df0ffafa6226bb0fc3d81261c25182110703a8f3c7e2",
+      "n_points": 25600
+    },
+    {
+      "run_id": "fa9b0064e94da63b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\fa9b0064e94da63b\\predictions.npz",
+      "sha256": "74853bdbd8c6ad6527f7fb7aa1eb90e4810e78878e1ece7a5de31cdabf4b9cc9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "9eeb2283e87a041a",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\9eeb2283e87a041a\\predictions.npz",
+      "sha256": "0797c0c2fb524f46468067fc8cc5c1f92e779729364b032802a7a251437f22a6",
+      "n_points": 25600
+    },
+    {
+      "run_id": "444521c8c62e0877",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\444521c8c62e0877\\predictions.npz",
+      "sha256": "43adcd0017f65b9c3b5d2e553d6e5a2151a0d93e0f0f24828f300b6aeab1f207",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b0aee4d3a0039837",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b0aee4d3a0039837\\predictions.npz",
+      "sha256": "e2ffc6f841526fd75614351035a1f7ee14172b61bcf5aa181e9c88cfb750eb67",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ffe5392691a668e0",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ffe5392691a668e0\\predictions.npz",
+      "sha256": "c0bd01df9d30a6a10dcd707235bafc8a0f2637b39a3e8f7bc5e020635b1f1fea",
+      "n_points": 25600
+    },
+    {
+      "run_id": "60570fa7c3c9fb6e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\60570fa7c3c9fb6e\\predictions.npz",
+      "sha256": "f807d231ffc1164a45998ae12766a0c4af9f99e74769152892d4f6e971ace32f",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c2aaf14a8cdf4df7",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c2aaf14a8cdf4df7\\predictions.npz",
+      "sha256": "abd60002d83cda90d6e50f53c2d644d136e54310274c4571d25fdc61270045d8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ff2b6aebf0396791",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ff2b6aebf0396791\\predictions.npz",
+      "sha256": "ba85c926f37b1449da0de44d3501b7d1789e2a750195a32baa9a13d61fc342f9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "adb91ae249a40cc2",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\adb91ae249a40cc2\\predictions.npz",
+      "sha256": "393fabe88f421b280f6981f888157bbe54431109589ed9aa4e13eecabba6a56b",
+      "n_points": 25600
+    },
+    {
+      "run_id": "a1b35d32db6a8cbe",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\a1b35d32db6a8cbe\\predictions.npz",
+      "sha256": "5ddd7e3747f3c14434b41849b16dba68afa45e8cbf424ae67d6e853ba2a41799",
+      "n_points": 25600
+    },
+    {
+      "run_id": "dafc752c24da1cfd",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\dafc752c24da1cfd\\predictions.npz",
+      "sha256": "04205a325b91289effea96b0498bef3b9425298a6e7c5865d69a087065464097",
+      "n_points": 25600
+    },
+    {
+      "run_id": "337059d786266cda",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\337059d786266cda\\predictions.npz",
+      "sha256": "303763d6ef4c0f6ae0ef5ec8a420391cc31ba88eac41b17e31810190a64fde4e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4bfffaea27f129c2",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4bfffaea27f129c2\\predictions.npz",
+      "sha256": "2c68025ef128291bbda98541283f4d62ce012d446335fad5e64065d64a7f6cc7",
+      "n_points": 25600
+    },
+    {
+      "run_id": "80761ab344a9085b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\80761ab344a9085b\\predictions.npz",
+      "sha256": "f481dc9ca5bbf62256169378d1c67eaf4df01b28b5f3e09b1b10841746601f36",
+      "n_points": 25600
+    },
+    {
+      "run_id": "56643e00ed28a10d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\56643e00ed28a10d\\predictions.npz",
+      "sha256": "9dc6d263b9a09a6117394f828d8da8bce26514cc7c20c19424c0621755e66db1",
+      "n_points": 25600
+    },
+    {
+      "run_id": "7479e0c0d0ea9863",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\7479e0c0d0ea9863\\predictions.npz",
+      "sha256": "d1f65957e2983907ecc3fc6152e2c975292e373ae7fafd73ef69b1dda7e6d1f8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "933b42e6d5a00bc0",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\933b42e6d5a00bc0\\predictions.npz",
+      "sha256": "3280c5c974b6ac37806d73a37cf19ebabf5726b831b0462082de211d722bfe13",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e5f312eeb9a19abb",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e5f312eeb9a19abb\\predictions.npz",
+      "sha256": "487486e2db9860d107b5501362ee76f9dfaf03c7f083b036027cabfa05079f84",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5330f2d04ddd8aaa",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5330f2d04ddd8aaa\\predictions.npz",
+      "sha256": "68f6be85723416225ee4d6e757f4f14d1990a0b181a31b392352decfb2fd9b4e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "26ee1ee265a316ea",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\26ee1ee265a316ea\\predictions.npz",
+      "sha256": "4d8402a5855a020daf311cac22429c3b723c4447c9f83ccc995dabebe02dd7e6",
+      "n_points": 25600
+    },
+    {
+      "run_id": "f1c174376c635178",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\f1c174376c635178\\predictions.npz",
+      "sha256": "cdda4bba8eff8cd3631da067014ef265eb17e3a771db12ec199829a5134fd564",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8913a7453b0a4b27",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\8913a7453b0a4b27\\predictions.npz",
+      "sha256": "84bc991c3712820cd1d950df168c8de8fc41be2cc476d4966cdc930e7f871c18",
+      "n_points": 25600
+    },
+    {
+      "run_id": "a4f00552d9cedd24",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\a4f00552d9cedd24\\predictions.npz",
+      "sha256": "20dbcc7722c1e42b38eeb8f11e196faebe3ce3e8c552f3be8bcc0e76a3c012ee",
+      "n_points": 25600
+    },
+    {
+      "run_id": "614ed344a25bf92e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\614ed344a25bf92e\\predictions.npz",
+      "sha256": "95173d183c52a69d7fa97506541120c66fe70ab0276d779ba3e2c60fbdc07611",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ce200ff42b5ded8f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ce200ff42b5ded8f\\predictions.npz",
+      "sha256": "dcaf76ec388979a33281e38b5e9000b2b952a8dd8b09a1dabb9cef48489e0056",
+      "n_points": 25600
+    },
+    {
+      "run_id": "0cddab667c2c3f3a",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\0cddab667c2c3f3a\\predictions.npz",
+      "sha256": "d86cf9aec7ad53a60b3c20e9a0ca0c1acb0b51b191f8bd4a2155c60b04a56b56",
+      "n_points": 25600
+    },
+    {
+      "run_id": "234ef78ab6733638",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\234ef78ab6733638\\predictions.npz",
+      "sha256": "7fe5b047655ee4ecc34d019619dc5eb154e8ea493bb77c2695435b1be60d1510",
+      "n_points": 25600
+    },
+    {
+      "run_id": "d07f51093da032dd",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\d07f51093da032dd\\predictions.npz",
+      "sha256": "e3bf8c31f1be9512e947a2d4ad561c01c2caaffcb7107dbbd3706bb9753b79a4",
+      "n_points": 25600
+    },
+    {
+      "run_id": "1d3bddc1f5dc8734",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\1d3bddc1f5dc8734\\predictions.npz",
+      "sha256": "c147b05feffbc3c5eb8827b417ee003ed47a6f32a383e7e096913f548437f611",
+      "n_points": 25600
+    },
+    {
+      "run_id": "89aa6c1a1519b2ea",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\89aa6c1a1519b2ea\\predictions.npz",
+      "sha256": "2ac37396de8204f60d7e7bb45eb5dc4659e1ef0e9e3bf0c124cf4818bec6f2ab",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ed1db7648591add0",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ed1db7648591add0\\predictions.npz",
+      "sha256": "58cfb1c26ae6ff82ca1fdcdaa856be28ffbbb61bc658f439dd569e51c1ac7360",
+      "n_points": 25600
+    },
+    {
+      "run_id": "dc7b0c355ad486d0",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\dc7b0c355ad486d0\\predictions.npz",
+      "sha256": "fe1eb859a4cd3d11e698eb35a969e2527d185a70afd1637d28dc2b5a8a241292",
+      "n_points": 25600
+    },
+    {
+      "run_id": "6dccd33bf840c292",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\6dccd33bf840c292\\predictions.npz",
+      "sha256": "7316d20c8938eec938608c3cce94daa5134185046b14c0b3f71eb94fe923aa0a",
+      "n_points": 25600
+    },
+    {
+      "run_id": "fc2a9c9085dbec88",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\fc2a9c9085dbec88\\predictions.npz",
+      "sha256": "d4909b4809565258689c75c44aa05ff3f2105147653e6b9fc76fe3332d64a10d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "6453e7b1e9627deb",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\6453e7b1e9627deb\\predictions.npz",
+      "sha256": "471cdbb5dffe772e62bae7419dc76599244bb413c1b726486ee05114cd2f96f7",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c3e42f3c3b27eb0e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c3e42f3c3b27eb0e\\predictions.npz",
+      "sha256": "a1dbffa568a4a068f9f3805eaa0a5f9753caa0e7cef227fce5a173bfe3bc550f",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e54fbd85b5ef1e60",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e54fbd85b5ef1e60\\predictions.npz",
+      "sha256": "e733f312b88f6ac49136b3847db61ddee5a2df5e2934b1b77afe0f8945f76c50",
+      "n_points": 25600
+    },
+    {
+      "run_id": "bec15d7ca35a216f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\bec15d7ca35a216f\\predictions.npz",
+      "sha256": "0507f0a7632a065625338b0122d598b6bf856051ed485f438ccdaf5153c9ef4e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4d401e8773a63b05",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4d401e8773a63b05\\predictions.npz",
+      "sha256": "b33bbcd296933cc3e9a01420050cfe2ecdc9e59d17b22e840871c0210f6b3fa5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "59d371a2b815db01",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\59d371a2b815db01\\predictions.npz",
+      "sha256": "4653f51031cc4ce0cc32e12708b7ae36ba701c1d0b953a7b3a955636818c9681",
+      "n_points": 25600
+    },
+    {
+      "run_id": "f52648ef9b08140e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\f52648ef9b08140e\\predictions.npz",
+      "sha256": "70c34da54a2305dbaf52267ab5f441953a489d237d3a2cc5699ee0b295c9b4ab",
+      "n_points": 25600
+    },
+    {
+      "run_id": "30cc3a60b2a1b65d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\30cc3a60b2a1b65d\\predictions.npz",
+      "sha256": "2289a5ca450166937a07ec0e857a4486763a2002a5828fa4eef25e5cab12e26d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "951cdda4b7ccd1e1",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\951cdda4b7ccd1e1\\predictions.npz",
+      "sha256": "0b7d7d79c419e7c142f938dd778c0db1af1a2146a2a637c41bd8708e5961d066",
+      "n_points": 25600
+    },
+    {
+      "run_id": "d2ea49fb1e37029e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\d2ea49fb1e37029e\\predictions.npz",
+      "sha256": "b63faf5113489df094cb975b105d51502c25dac2d47305ae7e1f47a84595a2a5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "2767362494f60384",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\2767362494f60384\\predictions.npz",
+      "sha256": "6c0c4a081c4a5c7fa38a35cb958f1f52f9b398091ccffcbfc498fcd31fe236e9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "9f8fff4b4fbcfc69",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\9f8fff4b4fbcfc69\\predictions.npz",
+      "sha256": "44f4858c54ae5c903f99be576acf079501b993726098cb4baa98352fcc5e4d19",
+      "n_points": 25600
+    },
+    {
+      "run_id": "bf9e403a70f58173",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\bf9e403a70f58173\\predictions.npz",
+      "sha256": "ce84991ba58900f905739ab03e18bda507818dbcf764d98b802cb48d1aa165a5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "254eb90d991c952b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\254eb90d991c952b\\predictions.npz",
+      "sha256": "59017909cfc5d15e8500fb579816923fdb4326b401172989ec6d31faed020fe5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "17de135ce026d95b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\17de135ce026d95b\\predictions.npz",
+      "sha256": "33b33f4c3b2948ed2321ff99c25e4711f5cd9b9c1cafd92b1125e62dc2728410",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ae37c7381aeccc7a",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ae37c7381aeccc7a\\predictions.npz",
+      "sha256": "4954ab44ba14f155fd565d442b89d5eb865c76137eac22860590f76f044371f5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ebbf35c1c0ea5eaf",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ebbf35c1c0ea5eaf\\predictions.npz",
+      "sha256": "062022cd51eb0eaa3d311d24dd40064e10049f3fc908005b5ccc544661a71b83",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b094ea138ae74b80",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b094ea138ae74b80\\predictions.npz",
+      "sha256": "860cbb8c8006b14f7472d1e675b51fecdb4c4fa261f7e2ca67b735bffedc03cd",
+      "n_points": 25600
+    },
+    {
+      "run_id": "43258af9c6db9104",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\43258af9c6db9104\\predictions.npz",
+      "sha256": "369de9e6ac8a28097daf9aab0e9400bc871cfe2058a9ece6d371114527782b4a",
+      "n_points": 25600
+    },
+    {
+      "run_id": "6420a164cc66165a",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\6420a164cc66165a\\predictions.npz",
+      "sha256": "a31f631fa62238db3d7c0eef566749fccd86d24dfd8f65cc9689235c4d6f1cff",
+      "n_points": 25600
+    },
+    {
+      "run_id": "fbbafe33990be928",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\fbbafe33990be928\\predictions.npz",
+      "sha256": "eb662a5982e9619971fc1b7cdf6abe626fdf1cce8502d21d651f57847e2f5383",
+      "n_points": 25600
+    },
+    {
+      "run_id": "1a19dc576db8f249",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\1a19dc576db8f249\\predictions.npz",
+      "sha256": "aff66ab1b75bfae386abf9ac7e49078102363a80759b84f89a2ead7fd607ddc9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e8c68ebae00797c1",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e8c68ebae00797c1\\predictions.npz",
+      "sha256": "b846fa5051edb435f277c9e49eb238979838151456290fd9e9e8b18f5cc70881",
+      "n_points": 25600
+    },
+    {
+      "run_id": "43d72a16e5755877",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\43d72a16e5755877\\predictions.npz",
+      "sha256": "718526654ac203cc3084529bf7b404603b876ecfd638d86bf3d7d522636b47bd",
+      "n_points": 25600
+    },
+    {
+      "run_id": "3e38b897d6bece56",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\3e38b897d6bece56\\predictions.npz",
+      "sha256": "05e456547c69c6ac2a003aa4ea63a42e96f3839638ca3b7d437ad2cb38000ca7",
+      "n_points": 25600
+    },
+    {
+      "run_id": "7f747abb102cb5fd",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\7f747abb102cb5fd\\predictions.npz",
+      "sha256": "5a8ecece92d29ec493ee00c518720401a0ab587cf20c5c1243d11855091e4cbb",
+      "n_points": 25600
+    },
+    {
+      "run_id": "91dda6a062fa159d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\91dda6a062fa159d\\predictions.npz",
+      "sha256": "22ff114044c32b68f3407567574eb9e9588263de3a0cb238b569bee19ab5a941",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8d37a7b008be796d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\8d37a7b008be796d\\predictions.npz",
+      "sha256": "3121e19a9bcfaee7b855ca3b52523f71bc887cc1143db7f7700e61ed3e10c8c3",
+      "n_points": 25600
+    },
+    {
+      "run_id": "863b41b79fd26bb9",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\863b41b79fd26bb9\\predictions.npz",
+      "sha256": "3b4a047ca355176d1e5c99a323df2cc0406d750ca853eff948a1c224607da9e1",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4c78c287feae3cba",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4c78c287feae3cba\\predictions.npz",
+      "sha256": "18a3d496d690bd262cccbbb97b931e15c1bc66064e15d0784a82232de2fd4f72",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4763a711dd4791b9",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4763a711dd4791b9\\predictions.npz",
+      "sha256": "91871277f9b5c27e398f02277ca27eafb0a654f26bbac49e4548218d9c16e0ac",
+      "n_points": 25600
+    },
+    {
+      "run_id": "6c1d5b78f6699630",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\6c1d5b78f6699630\\predictions.npz",
+      "sha256": "bd00b6908f2988bfb77cdec694c9b7c245fa57a94147b9c4c03a3621b30edbf9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "df9fd6923278043b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\df9fd6923278043b\\predictions.npz",
+      "sha256": "7cb66621f78777b8bc7898cb5c156ecfb0282e1d07d0e238d341f06cf1833a76",
+      "n_points": 25600
+    },
+    {
+      "run_id": "13698ffcd4945063",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\13698ffcd4945063\\predictions.npz",
+      "sha256": "250ccbcdceb11925537792a0c4ed902e96346bb0213a5e58dac86d8ea2a1a07e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "9fb086255d518e3d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\9fb086255d518e3d\\predictions.npz",
+      "sha256": "1653941be272d7eaacd6f7a0bd5cee50b841b6dd5bc52a718a82410f95f24582",
+      "n_points": 25600
+    },
+    {
+      "run_id": "9cd2e256d5f1f871",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\9cd2e256d5f1f871\\predictions.npz",
+      "sha256": "a361a68daa7601d062dc9d03549a5ed2c946dee83c09a179add9db00665bb6d1",
+      "n_points": 25600
+    },
+    {
+      "run_id": "d83d46c3d5ca70f6",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\d83d46c3d5ca70f6\\predictions.npz",
+      "sha256": "b6ee617d8d62a46b67b3c21a15f9395b23f696a9db1da492ba88dbe1d8faf12a",
+      "n_points": 25600
+    },
+    {
+      "run_id": "0739678ede1d194c",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\0739678ede1d194c\\predictions.npz",
+      "sha256": "be11df7134e617aca631057966e4d1c9d171d4b0725762be0ca504299743e84b",
+      "n_points": 25600
+    },
+    {
+      "run_id": "610eb7c1d21c157f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\610eb7c1d21c157f\\predictions.npz",
+      "sha256": "460be178397f9ae6c167b5df81e2a5b8178f678251bca45755b2954f15ef1e33",
+      "n_points": 25600
+    },
+    {
+      "run_id": "32fa78a043e5a1a6",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\32fa78a043e5a1a6\\predictions.npz",
+      "sha256": "5e2c47401e7127ae98819f7df99bf8682cb378063f0864f24d71f387a443042b",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b17d1cc614561a0d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b17d1cc614561a0d\\predictions.npz",
+      "sha256": "cc73030644d3c4f962187b1736ee1558b5072b66f89b48ec9dba131f5fb6ae92",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b59382b4fec50279",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b59382b4fec50279\\predictions.npz",
+      "sha256": "83fa8b710b41e2b1716ec7e357d21b395562a5ae6b204626709be19c353ca4c7",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ce90db448b9609ad",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ce90db448b9609ad\\predictions.npz",
+      "sha256": "87ec4c03df3b8b2e4574cde96163ce56bad0a2a135ec4ba34c5abef9114039bd",
+      "n_points": 25600
+    },
+    {
+      "run_id": "cd9a88c3190df70f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\cd9a88c3190df70f\\predictions.npz",
+      "sha256": "91a2f627a2e479fbc8e9aed44bb43ced864251023ed02166a5ee322998dfc8df",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5777058971d44674",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5777058971d44674\\predictions.npz",
+      "sha256": "ed05b912153c7f1180a4a99273b90317d0d3dd76d4a87cadc072236de544c3eb",
+      "n_points": 25600
+    },
+    {
+      "run_id": "550614635ee0df05",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\550614635ee0df05\\predictions.npz",
+      "sha256": "48a41e4bbdf3a3197146864d2f99fa9e006c2e960b54cf38d6df622e68e5c9f2",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8341d6af0d4298b7",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\8341d6af0d4298b7\\predictions.npz",
+      "sha256": "e0bd258fccb89fbfddc33711e650f51c2fb01a2e4cdfb2319be329c87b5e76dd",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5fd48b8f5d940ce8",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5fd48b8f5d940ce8\\predictions.npz",
+      "sha256": "7ecc59309e94d119bf5812c4b3697447472401f2cbd33f6b7effb0b34aa48c23",
+      "n_points": 25600
+    },
+    {
+      "run_id": "f569110bd6f86979",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\f569110bd6f86979\\predictions.npz",
+      "sha256": "42ae6420c01f7195b3c7c1918a7d03ac5f2df1980f4e72a86b071ca16641166e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8dd57340d8441da9",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\8dd57340d8441da9\\predictions.npz",
+      "sha256": "9a10f9ca1ac800c1313ad530107bf0c3a8e93bce5ab7dc4c4bccaefd50215d5f",
+      "n_points": 25600
+    },
+    {
+      "run_id": "738f96536caf88c8",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\738f96536caf88c8\\predictions.npz",
+      "sha256": "c93b1a9ad5e11d51ed72471feddfcef79ea5d18182127e0b72b2e467cf97d179",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e8bcd369bf9672b4",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e8bcd369bf9672b4\\predictions.npz",
+      "sha256": "38ba94f1d93c4b6058336c943a2256b66e9c33ed161320da6ee50c63103f2f5d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "29e204a591ebd695",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\29e204a591ebd695\\predictions.npz",
+      "sha256": "2bad07debb1495e9e994ac67f70fd9d761f5c1cd42f13a065eacf727506cfed6",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b3d0d498a70b9ea1",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b3d0d498a70b9ea1\\predictions.npz",
+      "sha256": "3514ebf27082aae68777484511c18fe17fc0c99e8fc6d1e661f8accca70727e9",
+      "n_points": 25600
+    },
+    {
+      "run_id": "bcad1c76c5bf730a",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\bcad1c76c5bf730a\\predictions.npz",
+      "sha256": "25d8d5802506be9a27911473f458516afbce1e1a9640b06ddffe03f5ecaef3a8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "7ab9469951fe6eae",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\7ab9469951fe6eae\\predictions.npz",
+      "sha256": "6db84f38eed96428d819609d9b99bfbab0a89aeeeb33fd02602ed79368e59d7d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "87395b0ee8035556",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\87395b0ee8035556\\predictions.npz",
+      "sha256": "5656ac50c345c23f4ae5db2b2dec486f5eaa68ae0418e306f9c192344e90c27e",
+      "n_points": 25600
+    },
+    {
+      "run_id": "6dc75623255717c9",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\6dc75623255717c9\\predictions.npz",
+      "sha256": "49e333ba608bcf401348e45e9c7e0619a2650eb0b3f645e518cf31ba6f71dcda",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8422a7abef72e601",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\8422a7abef72e601\\predictions.npz",
+      "sha256": "374e263b76682bd06f54b20395f3b6162b8b7db3bed503915a605d6fda9c7c89",
+      "n_points": 25600
+    },
+    {
+      "run_id": "cb0056e5e4e04192",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\cb0056e5e4e04192\\predictions.npz",
+      "sha256": "663fecd0135a966d117101624f3d6ba081f97bc35595cf1294c3889ce439b8e5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "18518abff9e0b1f9",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\18518abff9e0b1f9\\predictions.npz",
+      "sha256": "f050e94a707be28204456e6ebf1f1444e96b77a0e79e6c81f15d90cde51639e6",
+      "n_points": 25600
+    },
+    {
+      "run_id": "314ae12034727a7b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\314ae12034727a7b\\predictions.npz",
+      "sha256": "924ee211439884230b04a5d43b8f96dd9e6968e3488aee3caf3f3fb0770b8654",
+      "n_points": 25600
+    },
+    {
+      "run_id": "06e925413998fdd9",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\06e925413998fdd9\\predictions.npz",
+      "sha256": "3d35e9619e4146893cccda701b9a99b0a9623a4cbfbdc0e9d916d1287a3030ed",
+      "n_points": 25600
+    },
+    {
+      "run_id": "a975eb073cd4b9b8",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\a975eb073cd4b9b8\\predictions.npz",
+      "sha256": "9e37480145eb211b12726094df3c1377a099cb47445c628f00caa4b3b4eb81a2",
+      "n_points": 25600
+    },
+    {
+      "run_id": "91c70e2e52dd5dca",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\91c70e2e52dd5dca\\predictions.npz",
+      "sha256": "bfb16b87c4f1ef00f59e37990f7ec043f5253d7e4b358f9a56f6b640852e04ec",
+      "n_points": 25600
+    },
+    {
+      "run_id": "d90f4dcc393acc6e",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\d90f4dcc393acc6e\\predictions.npz",
+      "sha256": "3406bb3e1bdebee04abc16a30dcaf9972ae4b998cf40813f97a3178365bb88a8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "6f1aa2959f202232",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\6f1aa2959f202232\\predictions.npz",
+      "sha256": "753cca9b5a068acca9dd370dffb940fb0d055e1f438bc77c48cc7d5121367886",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e3e5412cf9d509a7",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e3e5412cf9d509a7\\predictions.npz",
+      "sha256": "58a10fbc2e185b357513df5af96daf8c67517a78ff9e783ace8aec1909509f4b",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e57bfd530ff7fe27",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e57bfd530ff7fe27\\predictions.npz",
+      "sha256": "47c243f9d5d943ab78efe00c909fcd5994f714bc543f597600696a7255c2dede",
+      "n_points": 25600
+    },
+    {
+      "run_id": "437b7cbcf944307b",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\437b7cbcf944307b\\predictions.npz",
+      "sha256": "c531a9ae6c11811d266f51638d2c40085da52134f9895af1051dfc3b38fd4de4",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ccd08331e3bdbc89",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ccd08331e3bdbc89\\predictions.npz",
+      "sha256": "7e5467dd6975f1c9489def34e66818d8b647d2a97deba234086b5df23d3ec078",
+      "n_points": 25600
+    },
+    {
+      "run_id": "a10343b77ce12542",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\a10343b77ce12542\\predictions.npz",
+      "sha256": "b4f33ee8c55240cd43a8198af35e93a503eaa7ab46846d52634ecf7f87425edf",
+      "n_points": 25600
+    },
+    {
+      "run_id": "758d6268d9b62f75",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\758d6268d9b62f75\\predictions.npz",
+      "sha256": "e1511215c3145fcd8304c7ae2ebb9626ee6306a92afc0437cdd0f311d7ab4c08",
+      "n_points": 25600
+    },
+    {
+      "run_id": "582861c6d814b701",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\582861c6d814b701\\predictions.npz",
+      "sha256": "6b6982a480cd0625f9ee59a9b25358b33e77b405d75d7dcf9d25c58416c003df",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e2a26231a4eb5cea",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e2a26231a4eb5cea\\predictions.npz",
+      "sha256": "e5dd6206224ccde5c15b327d92f0cbacae12ec20d3ef3db52c3ed0aa66ff4abe",
+      "n_points": 25600
+    },
+    {
+      "run_id": "65eeb403691ee91a",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\65eeb403691ee91a\\predictions.npz",
+      "sha256": "1fad42df71eaa6e8ac581cb3801cb6f8de8871dd1016d756c449ea82102c0e90",
+      "n_points": 25600
+    },
+    {
+      "run_id": "7bad5da1601fa36c",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\7bad5da1601fa36c\\predictions.npz",
+      "sha256": "d69376ec3a3595ac3d4c1319602382684acd39cc3c2baf5f3fce2f1e26ae83c3",
+      "n_points": 25600
+    },
+    {
+      "run_id": "1c1d59a23fa7f302",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\1c1d59a23fa7f302\\predictions.npz",
+      "sha256": "3d7cdf2a647e9c8f48e1802783c9a19f612a1f17f4c2ed50b5ddb0058438d8e5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "98d29b5a6d4ca976",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\98d29b5a6d4ca976\\predictions.npz",
+      "sha256": "e2028416ec6a87781941125982ee85848e99898c516c7403dbb760ae6230d19c",
+      "n_points": 25600
+    },
+    {
+      "run_id": "2b7a0081924fab7d",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\2b7a0081924fab7d\\predictions.npz",
+      "sha256": "5bbaff3e2f13e5cbf65d968b94f6e2126d4ea595fe630f5dbe5fb5c983f0fac2",
+      "n_points": 25600
+    },
+    {
+      "run_id": "fee4c129459d46a5",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\fee4c129459d46a5\\predictions.npz",
+      "sha256": "2ae796e87f8baec09490894289f3de21f0d62dcb3cc5621a2bfebbf151a5b603",
+      "n_points": 25600
+    },
+    {
+      "run_id": "cb99618d49bfa596",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\cb99618d49bfa596\\predictions.npz",
+      "sha256": "ceac761f192b78e5e5da076596eec00ec906d9dd50f36d7c37141dcc70e01aca",
+      "n_points": 25600
+    },
+    {
+      "run_id": "78f0945ef918aeec",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\78f0945ef918aeec\\predictions.npz",
+      "sha256": "17d446fbfbbe09e6d58867f49ab585441908e5d2abf33ae17aa3782c71b97020",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5f8f540497c26114",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5f8f540497c26114\\predictions.npz",
+      "sha256": "f938edd40862f7bd5b02e36f8a874c605cde713dbca74266d3c1c25ce2c0b94a",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4af8a9e1193b004f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4af8a9e1193b004f\\predictions.npz",
+      "sha256": "2365338bd9badc54a64349b665f6076020fff728e7830bf08854ac930978a89d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b31e672ca9e05491",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b31e672ca9e05491\\predictions.npz",
+      "sha256": "576210219ab8111f948840d8e7e01d8f3f5d8894eb657cfc1f5a71a3a4241fd8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "43e3db2729d16604",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\43e3db2729d16604\\predictions.npz",
+      "sha256": "f7505f70a466ee64cfc53494dcfe379bf798c586aa8535aedf987fa59cfcbdb8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "813569dfcd7de45f",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\813569dfcd7de45f\\predictions.npz",
+      "sha256": "09ec8e0b6e5ade6efb0856fd9b6f4167a80075d5e5675897eb3a8e3355b8a7ee",
+      "n_points": 25600
+    },
+    {
+      "run_id": "d41bcf452cb6c4b6",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\d41bcf452cb6c4b6\\predictions.npz",
+      "sha256": "6120933cbbd5126f9ef0ca8d16406d7b287453c8e8cb1d4bbe5964c53f5c2233",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e145e43851b234e7",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e145e43851b234e7\\predictions.npz",
+      "sha256": "5ea4ff6fa1e1b23673f89a1c23a9403bab2e30e8ae816df4c3dc722c54258571",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c6401b35e85d00db",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c6401b35e85d00db\\predictions.npz",
+      "sha256": "fce977ebaa67de52bc2c4f3f41b704f8687f038d2c0ae10d3e4956cec4214e27",
+      "n_points": 25600
+    },
+    {
+      "run_id": "60ea89de23ffc070",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\60ea89de23ffc070\\predictions.npz",
+      "sha256": "aa262337dbdd8f107a230a91295b357b6890a32533fcb6dd74a5c178ee5fd92b",
+      "n_points": 25600
+    },
+    {
+      "run_id": "97c5e50b97f2eb10",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\97c5e50b97f2eb10\\predictions.npz",
+      "sha256": "34923d0177fa46742d5cca861d23899b68431be9326ab377b67c47340b1faa89",
+      "n_points": 25600
+    },
+    {
+      "run_id": "982e4cec873167ea",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\982e4cec873167ea\\predictions.npz",
+      "sha256": "d6f2ffd469d0be704de98cd150bc15d7f4ae2582e1648b9083195b06799d930d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "c5cadc1c0ccdcebf",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\c5cadc1c0ccdcebf\\predictions.npz",
+      "sha256": "2d5160d0ed3b9745a2fbb43346803fae2bc8e6fc74b93bafea95517447c59ccc",
+      "n_points": 25600
+    },
+    {
+      "run_id": "a99300913e63aa5c",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\a99300913e63aa5c\\predictions.npz",
+      "sha256": "2cc315e665f06ec7c023f0b665597d27993dc9a7cd00b5e7cee89a27c22b3d88",
+      "n_points": 25600
+    },
+    {
+      "run_id": "94efe59cc44078fa",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\94efe59cc44078fa\\predictions.npz",
+      "sha256": "324c32b2242a205d7b003ec9f262dcb94e8143ee41786ace1264b281435d7cd5",
+      "n_points": 25600
+    },
+    {
+      "run_id": "1c244d49eb439aed",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\1c244d49eb439aed\\predictions.npz",
+      "sha256": "0a358084a275227515d79f3ee4bc9369721449421159947ee6187411c2711b92",
+      "n_points": 25600
+    },
+    {
+      "run_id": "a7d2b9baf8362aec",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\a7d2b9baf8362aec\\predictions.npz",
+      "sha256": "c8b11ca4dbd8e5eb4b66465859e0f3a6060971b1245c721bee01a87a9316ba7f",
+      "n_points": 25600
+    },
+    {
+      "run_id": "5a07377ec07d0191",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\5a07377ec07d0191\\predictions.npz",
+      "sha256": "8d2146e85153175735d74ac76a457515c819a7cb15c1ec75f2a832d2ecf81194",
+      "n_points": 25600
+    },
+    {
+      "run_id": "e2a4b5119a9365db",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\e2a4b5119a9365db\\predictions.npz",
+      "sha256": "92193808816478cf714b109d656b8a79b66cb8f30c9ff9f3b02b48a729a23e44",
+      "n_points": 25600
+    },
+    {
+      "run_id": "b94dac5170090918",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\b94dac5170090918\\predictions.npz",
+      "sha256": "d081e5dfc757f26c942246153bb28e515e4871f78547de5d21cfdcb90cd43a47",
+      "n_points": 25600
+    },
+    {
+      "run_id": "57cf6d9506f46480",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\57cf6d9506f46480\\predictions.npz",
+      "sha256": "f2773f6334f56d792a4777adfee0cdcb2d599e8630fa66425a2a580b244a92a8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "dc05b06e076363ca",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\dc05b06e076363ca\\predictions.npz",
+      "sha256": "c7fbb73ae852d41c26b9332e5b29e2ab00d054a033f3fe606b86e8f76162b659",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4ad073cd64c40993",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4ad073cd64c40993\\predictions.npz",
+      "sha256": "30c8170c858fbe4e6f86234c02b4934b6dc3415dcfb578bede60ab2a74bfdf3d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "2eecdb9f6faecde3",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\2eecdb9f6faecde3\\predictions.npz",
+      "sha256": "f33fa5f7adecca74647b11bead08c2e6b6e2dec5a6c2ee7880ccebb8bad3d1a2",
+      "n_points": 25600
+    },
+    {
+      "run_id": "ef8fa118919ae778",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\ef8fa118919ae778\\predictions.npz",
+      "sha256": "61874a513f1284fb58586536ded087e0db7ddecc5ac7dbea6d7734d7b6e131af",
+      "n_points": 25600
+    },
+    {
+      "run_id": "16b87993a6653064",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\16b87993a6653064\\predictions.npz",
+      "sha256": "0edf761b2152c46a5af3561060f97ea752a16a4d9ca39c12a43b037916f0ce71",
+      "n_points": 25600
+    },
+    {
+      "run_id": "19336573537ec0f0",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\19336573537ec0f0\\predictions.npz",
+      "sha256": "a0ee258726a5f2bdbee836705cc18e03414bacb82e1690ea7d6780e4e2982167",
+      "n_points": 25600
+    },
+    {
+      "run_id": "aa9a58a74d4d3dc6",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\aa9a58a74d4d3dc6\\predictions.npz",
+      "sha256": "a011876431233ecb029f14edb1f105da2988ad430cd27d8a756fad5d1b005178",
+      "n_points": 25600
+    },
+    {
+      "run_id": "cb87ec4b7b307390",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\cb87ec4b7b307390\\predictions.npz",
+      "sha256": "32a00160dc30b2587de268147263de31cf2cff5ccb4a0356185fa43a873755c8",
+      "n_points": 25600
+    },
+    {
+      "run_id": "520704242b57f1d3",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\520704242b57f1d3\\predictions.npz",
+      "sha256": "a82480205b3e2fd096f60f855a04e59bbf1e1129b44b55621eb650725ae55ecf",
+      "n_points": 25600
+    },
+    {
+      "run_id": "4e4ac1d75250a0ab",
+      "path": "pikan-dissertation\\results\\revision_parallel\\runs\\4e4ac1d75250a0ab\\predictions.npz",
+      "sha256": "bd7913cdc2b01bbba15d954c6d26d731c659df48c4b0d18f6513d3c6b447e65a",
+      "n_points": 25600
+    },
+    {
+      "run_id": "9fb45de5238c35ff",
+      "path": "pikan-dissertation\\results\\revision\\runs\\9fb45de5238c35ff\\predictions.npz",
+      "sha256": "6f0d54aefd3db95ba480644cba8bdda961d703fc1dd5c42191eb3a859f345554",
+      "n_points": 25600
+    },
+    {
+      "run_id": "8868949cda5c25d9",
+      "path": "pikan-dissertation\\results\\revision\\runs\\8868949cda5c25d9\\predictions.npz",
+      "sha256": "d6f2ffd469d0be704de98cd150bc15d7f4ae2582e1648b9083195b06799d930d",
+      "n_points": 25600
+    },
+    {
+      "run_id": "47c1d5dc584a5951",
+      "path": "pikan-dissertation\\results\\revision\\runs\\47c1d5dc584a5951\\predictions.npz",
+      "sha256": "2bfaa9646ae209c734e697128b6e73cb82a0c1c112359109862cc3cdfa818b3a",
+      "n_points": 25600
+    }
+  ],
+  "reference_grid_points": 25600,
+  "spatial_illustration_seed": 42,
+  "spatial_illustration_selection": "first seed in declared list, not selected by achieved error",
+  "cautions": [
+    "Uniform refinement remains stronger in both default comparisons",
+    "Sensitivity controls were not retuned for every variant",
+    "Some sensitivity settings have substantial seed outliers",
+    "Sampled maximum is not a continuous supremum bound",
+    "No equal-time or broad speed advantage is inferred"
+  ],
+  "manuscript_changed": false,
+  "submission_package_changed": false
+}

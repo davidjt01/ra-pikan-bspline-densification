@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\small
+\caption{Controlled core results: failure-aware median relative sample $L^2$ error across ten planned seeds. Gates are off. All methods use paired initial collocation and condition data; advection includes the corrected horizontal Neumann conditions. One targeted/RAR-D advection run fails during L-BFGS and remains in the failure-aware median (marked $\dagger$).}
+\label{tab:controlled_core}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Model / schedule & Sampling & Allen--Cahn $\varepsilon=.05$ & Advection $\mathrm{Pe}=100$ \\
+\midrule
+Fixed B-spline & Fixed & $6.25\times10^{-3}$ & $2.862$ \\
+Fixed B-spline & RAR-D augmentation & $6.65\times10^{-3}$ & $2.870$ \\
+Uniform B-spline & Fixed & $4.56\times10^{-4}$ & $2.352$ \\
+Uniform B-spline & RAR-D augmentation & $3.50\times10^{-4}$ & $2.641$ \\
+Targeted B-spline & Fixed & $3.50\times10^{-3}$ & $2.880$ \\
+Targeted B-spline & RAR-D augmentation & $6.28\times10^{-3}$ & $3.018$$^{\dagger}$ \\
+Hybrid B-spline & Fixed & $7.00\times10^{-4}$ & $2.715$ \\
+Hybrid B-spline & RAR-D augmentation & $4.36\times10^{-4}$ & $2.935$ \\
+MLP & Fixed & $0.115$ & $2.895$ \\
+Chebyshev & Fixed & $6.25\times10^{-3}$ & $2.876$ \\
+MLP & RAD replacement & $0.132$ & $2.888$ \\
+\bottomrule
+\end{tabular}
+\end{table}

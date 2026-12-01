@@ -1,0 +1,24 @@
+\begin{longtable}{@{}llll@{}}
+\caption{Local optimizer-state control with RAR-D, ten seeds per cell. Values are medians. Linear-index transport is a local adaptation, not a reproduction of jaxKAN.}\label{tab:followup_optimizer}\\
+\toprule
+Setting & Schedule & State policy & Median error \\
+\midrule
+\endfirsthead
+\toprule
+Setting & Schedule & State policy & Median error \\
+\midrule
+\endhead
+\bottomrule\endfoot
+AC 0.05 & fixed & reset & $6.65\times10^{-3}$ \\
+AC 0.05 & fixed & linear-index & 0.014 \\
+AC 0.05 & uniform & reset & $3.50\times10^{-4}$ \\
+AC 0.05 & uniform & linear-index & $7.02\times10^{-4}$ \\
+AC 0.05 & hybrid & reset & $4.36\times10^{-4}$ \\
+AC 0.05 & hybrid & linear-index & $1.07\times10^{-3}$ \\
+Adv. 100.0 & fixed & reset & 2.870 \\
+Adv. 100.0 & fixed & linear-index & 2.900 \\
+Adv. 100.0 & uniform & reset & 2.641 \\
+Adv. 100.0 & uniform & linear-index & 2.881 \\
+Adv. 100.0 & hybrid & reset & 2.935 \\
+Adv. 100.0 & hybrid & linear-index & 3.007 \\
+\end{longtable}

@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Original-protocol mean $\pm$ sample standard deviation of relative $L^2$ errors, ten seeds. Burgers column values denote viscosity $\nu$; Allen--Cahn (AC) values denote $\varepsilon$. Bold marks the lowest mean within a column. Other benchmarks appear in Table~\ref{tab:accuracy_other}.}
+\label{tab:accuracy}
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & Burgers .01 & Burgers .005 & Burgers .001 & AC .1 & AC .05 \\
+\midrule
+MLP-PINN & $0.135\pm0.030$ & $0.294\pm0.026$ & $0.363\pm0.011$ & $0.082\pm0.034$ & $0.116\pm0.042$ \\
+RAR-D PINN & $0.145\pm0.022$ & $0.271\pm0.021$ & $0.355\pm0.012$ & $0.102\pm0.046$ & $0.140\pm0.047$ \\
+Fixed ChebyPIKAN & $\mathbf{0.059\pm0.025}$ & $\mathbf{0.152\pm0.045}$ & $0.342\pm0.013$ & $0.006\pm0.001$ & $0.011\pm0.003$ \\
+Fixed B-spline PIKAN & $0.308\pm0.043$ & $0.318\pm0.017$ & $0.354\pm0.012$ & $0.012\pm0.006$ & $0.011\pm0.002$ \\
+Uniform-ext PIKAN & $0.183\pm0.089$ & $0.286\pm0.049$ & $\mathbf{0.296\pm0.049}$ & $6.05\times10^{-4}\pm2.04\times10^{-4}$ & $9.01\times10^{-4}\pm3.73\times10^{-4}$ \\
+\rapikan{} & $0.193\pm0.121$ & $0.322\pm0.075$ & $0.350\pm0.033$ & $\mathbf{4.80\times10^{-4}\pm8.68\times10^{-5}}$ & $\mathbf{4.91\times10^{-4}\pm6.49\times10^{-5}}$ \\
+\bottomrule
+\end{tabular}}
+\end{table}

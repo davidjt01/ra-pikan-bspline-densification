@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Retrospective paired reanalysis of original RA-PIKAN versus original Uniform-ext PIKAN errors. Negative median differences and rank-biserial effects favour RA-PIKAN. Confidence intervals are paired percentile-bootstrap intervals (10,000 resamples), not simultaneous intervals. Holm correction covers RA-PIKAN versus five baselines separately within each setting. These are original-protocol results, not the new controlled ablation.}
+\label{tab:revision_effects}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Setting & Median difference & CI lower & CI upper & $r_{\mathrm{rb}}$ & $p_{\mathrm{Holm}}$ \\
+\midrule
+Allen--Cahn $\varepsilon=0.1$ & $-6.53\times10^{-5}$ & $-1.72\times10^{-4}$ & $1.48\times10^{-5}$ & $-0.600$ & $0.105$ \\
+Allen--Cahn $\varepsilon=0.05$ & $-3.39\times10^{-4}$ & $-7.60\times10^{-4}$ & $-7.70\times10^{-5}$ & $-0.855$ & $0.014$ \\
+Burgers $\nu=0.01$ & $0.023$ & $-0.120$ & $0.159$ & $0.055$ & $0.967$ \\
+Burgers $\nu=0.005$ & $0.038$ & $-0.020$ & $0.087$ & $0.491$ & $0.641$ \\
+Burgers $\nu=0.001$ & $0.055$ & $0.003$ & $0.098$ & $0.855$ & $0.068$ \\
+Adv.--diff. $\mathrm{Pe}=100.0$ & $-0.862$ & $-1.747$ & $-0.110$ & $-0.818$ & $0.020$ \\
+Adv.--diff. $\mathrm{Pe}=500.0$ & $0.016$ & $-0.089$ & $0.070$ & $-0.091$ & $1.000$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Duffing is not tested here because Uniform-ext PIKAN has a nonfinite outcome; no paired observation is silently removed.
+\end{table}
